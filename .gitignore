@@ -1,0 +1,17 @@
+# virtual environments
+.venv/
+venv/
+
+# secrets: never commit these
+.env
+.env.*
+*.key
+.anthropic_key
+
+# python junk
+__pycache__/
+*.pyc
+
+# editor files
+.idea/
+.vscode/
