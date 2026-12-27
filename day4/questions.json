@@ -1,0 +1,57 @@
+[
+  {
+    "question": "What is the Pro plan limit for failed payments?",
+    "expected": "30 per month",
+    "doc": "kb-003"
+  },
+  {
+    "question": "What is the Pro plan limit for email change?",
+    "expected": "81 per day",
+    "doc": "kb-023"
+  },
+  {
+    "question": "What is the Pro plan limit for api key rotation?",
+    "expected": "12 per week",
+    "doc": "kb-043"
+  },
+  {
+    "question": "What is the Pro plan limit for pagination?",
+    "expected": "51 per hour",
+    "doc": "kb-063"
+  },
+  {
+    "question": "What is the Pro plan limit for crm connector?",
+    "expected": "54 per month",
+    "doc": "kb-083"
+  },
+  {
+    "question": "What is the Pro plan limit for backup schedule?",
+    "expected": "75 per day",
+    "doc": "kb-103"
+  },
+  {
+    "question": "What is the Pro plan limit for login outage?",
+    "expected": "12 per incident",
+    "doc": "kb-123"
+  },
+  {
+    "question": "What is the Pro plan limit for inviting teammates?",
+    "expected": "24 per week",
+    "doc": "kb-143"
+  },
+  {
+    "question": "What is the Pro plan limit for push settings?",
+    "expected": "60 per day",
+    "doc": "kb-163"
+  },
+  {
+    "question": "What is the Pro plan limit for response time report?",
+    "expected": "18 per month",
+    "doc": "kb-183"
+  },
+  {
+    "question": "How many days does a Pro plan customer have to ask for a refund?",
+    "expected": "30 days",
+    "doc": "kb-004"
+  }
+]

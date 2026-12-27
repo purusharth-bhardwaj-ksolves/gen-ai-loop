@@ -16,3 +16,7 @@ __pycache__/
 .idea/
 .vscode/
 day3/audit.log
+
+# day 4
+day4/.model_cache/
+day4/memory.db
